@@ -1,0 +1,10 @@
+.local-img{
+    height: 730px;
+    object-fit: cover;
+}
+
+.local-imgcard{
+    height: 300px;
+    object-fit: cover;
+}
+
